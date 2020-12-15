@@ -86,4 +86,9 @@ Section-name:
     display_name:
       - {option 1}
       - {option 2}
+  camera:
+    Frontdoor:
+      url: http://x.x.x.x:88/cgi-bin/CGIStream.cgi?cmd=GetMJStream&usr=xxx&pwd=xxx
+    Backdoor:
+      url: rtsp://x.x.x.x:88/cgi-bin/CGIStream.cgi?cmd=GetMJStream&usr=xxx&pwd=xxx
 ```
