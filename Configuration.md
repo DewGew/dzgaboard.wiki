@@ -77,15 +77,13 @@ Section-name:
    device_name:
      - '{idx}'
      - icon_name
- switches:
-   # Switchtypes: switch, dimmer, selector_switch, setpoint, setpoint_slider, pushon, pushoff, group, scene, rgb
+ component1:
    device_name:
-     - '{idx}
-     - switch_type
-   # domoticz_smart_charts:
-   # domoticz_counter_charts:
-   domoticz_temp_charts:
       -'{idx}'
-      - option 1
-      - option 2
+      - {option 1}
+      - {option 2}
+ component2:
+    display_name:
+      - {option 1}
+      - {option 2}
 ```
