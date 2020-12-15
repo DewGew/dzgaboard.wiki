@@ -31,4 +31,12 @@ general_settings:
     language: gb
     # Google Maps Embed API key
     google_maps_api_key: XXX
+  # Required for plugin ANWB
+  anwb:                                                                                                                                                                                                    
+    startPoint: "address housenumber, city"                                                                                                                                                                                                               
+    endPoint: "address housenumber, city"
+  # Required for plugin iCloud                                                                                                                                                                                                        
+  icloud:                                                                                                                                                                                                   
+    user: apple-ID                                                                                                                                                                                                   
+    password: ******                                                                  
 ```
